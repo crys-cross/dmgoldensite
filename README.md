@@ -1,8 +1,8 @@
-# DMG Marine — website
+# DM Golden — website
 
-One-page marketing site for **DMG Marine Products Trading**, a BFAR-accredited live food fish exporter in the Philippines. The site shows the trade route from six wild fishing grounds, through a live holding and packing hub in Manila, to seafood buyers in six Asian markets. It also covers the live species on offer and has a quote request form.
+One-page marketing site for **DM Golden Marine Products Trading**, a BFAR-accredited live food fish exporter in the Philippines. The site shows the trade route from six wild fishing grounds, through a live holding and packing hub in Manila, to seafood buyers in six Asian markets. It also covers the live species on offer and has a quote request form.
 
-The visual concept is called **Sunlit Routes**: the page descends through a sunlit water column, from the bright surface (hero and route map) down to the sea floor (contact). It uses gold-foil type, caustic light, light shafts and rising bubbles.
+The visual concept is called **Sunlit Routes**: the page descends through a sunlit water column, from the bright surface (hero and route map) down to the sea floor (contact). It uses soft caustic light, light shafts, a few rising bubbles and gold accents. A switch in the header (or the menu on smaller screens) turns animation off.
 
 ## Languages
 
@@ -15,7 +15,7 @@ The visual concept is called **Sunlit Routes**: the page descends through a sunl
 
 The language button in the header switches between them and keeps the visitor's place on the page. Every language is pre-rendered as a static page with its own `<html lang>`, title, description and hreflang alternates.
 
-Species common names and place names are localized. Latin species names, port codes (MNL, HKG…), the BFAR license number and the "DMG Marine" brand are never translated.
+Species common names and place names are localized. Latin species names, port codes (MNL, HKG…), the BFAR license number and the "DM Golden" brand are never translated.
 
 ## Page sections
 
@@ -54,7 +54,7 @@ src/
     (en)/            English root layout + page, served at /
     [lang]/          root layout + page for /zh-CN, /zh-TW, /vi
     globals.css      tokens, water-zone backgrounds, effects, locale typography
-    icon.svg         favicon (brand mark)
+    icon.png         favicon, and apple-icon.png for phone home screens
   components/
     site/            page sections (hero, route-map, products, sourcing, export-board,
                      credentials, contact, header, language-switcher, …)
@@ -67,7 +67,7 @@ src/
     data.ts          map coordinates, place codes, product list, license number
 public/
   images/            product and sourcing photos (WebP)
-  mark.svg           brand mark
+  mark.webp          brand mark
 ```
 
 ## Editing content

@@ -7,12 +7,11 @@ export function Credentials({ t }: { t: Dictionary["credentials"] }) {
     <section className="zone-deeper relative py-[112px]">
       <div className="mx-auto max-w-6xl px-5 md:px-10">
         <div className="surface-elev reveal relative grid items-center gap-10 overflow-hidden rounded-[32px] p-8 md:grid-cols-[auto_1fr_auto] md:p-14">
-          <div className="scales pointer-events-none absolute inset-0 opacity-40" />
           <div
             className="relative mx-auto grid h-36 w-36 place-items-center rounded-full"
             style={{
               background: "conic-gradient(from 200deg, #B88600, #FFF3C9, #F2B705, #8A6500, #FFD55A, #B88600)",
-              boxShadow: "0 20px 50px -10px rgba(242,183,5,.45)",
+              boxShadow: "0 14px 30px -14px rgba(8,30,66,.6)",
             }}
           >
             <div className="grid h-[124px] w-[124px] place-items-center rounded-full bg-lagoon-800" style={{ boxShadow: "inset 0 2px 10px rgba(8,30,66,.6)" }}>

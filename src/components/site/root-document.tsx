@@ -10,6 +10,7 @@ import {
 import type { ReactNode } from "react";
 import { Toaster } from "@/components/ui/sonner";
 import { localeInfo, type Locale } from "@/i18n/config";
+import { motionScript } from "@/lib/motion-script";
 import "../../app/globals.css";
 
 const playfair = Playfair_Display({
@@ -36,9 +37,11 @@ export function RootDocument({ locale, children }: { locale: Locale; children: R
   return (
     <html
       lang={localeInfo[locale].htmlLang}
+      suppressHydrationWarning // motionScript may add data-motion before hydration
       className={`${playfair.variable} ${montserrat.variable} ${jetbrains.variable} ${cjkFonts[locale] ?? ""}`}
     >
       <body className="antialiased">
+        <script dangerouslySetInnerHTML={{ __html: motionScript }} />
         {children}
         <Toaster theme="dark" position="bottom-center" />
       </body>

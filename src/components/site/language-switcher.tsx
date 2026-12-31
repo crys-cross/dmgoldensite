@@ -18,7 +18,7 @@ export function LanguageSwitcher({ locale, t }: Props) {
     <DropdownMenu onOpenChange={(open) => open && setHash(window.location.hash)}>
       <DropdownMenuTrigger
         aria-label={`${t.label}: ${localeInfo[locale].label}`}
-        className="lang-trigger inline-flex h-10 items-center gap-2 rounded-full px-3 text-[12px] font-bold tracking-wider text-gold-100 sm:px-3.5"
+        className="lang-trigger inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-full px-3 text-[12px] font-bold tracking-wider text-gold-100 sm:px-3.5"
       >
         <LanguagesIcon aria-hidden="true" className="size-4 text-gold-200" strokeWidth={1.75} />
         <span className="hidden sm:inline">{localeInfo[locale].short}</span>

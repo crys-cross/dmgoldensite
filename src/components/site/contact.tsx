@@ -10,7 +10,6 @@ import type { Dictionary } from "@/i18n/get-dictionary";
 import { LICENSE } from "@/lib/data";
 import { Accent } from "./accent";
 import { Shaft } from "./ambient";
-import { Particles } from "./particles";
 
 const REQUIRED = ["name", "email", "destination"] as const;
 const labelClass = "tag grid gap-2 text-[11px] leading-[1.5] font-normal text-lagoon-100/70";
@@ -40,7 +39,6 @@ export function Contact({ t, footer }: { t: Dictionary["contact"]; footer: Dicti
     <footer id="contact" className="zone-floor grain relative isolate overflow-hidden pt-[112px] pb-10">
       <Shaft left="62%" rotate={14} opacity={0.6} />
       <Shaft left="78%" rotate={20} delay="-5s" width="9%" opacity={0.5} />
-      <Particles sparse />
       <div className="relative z-[1] mx-auto max-w-7xl px-5 md:px-10">
         <div className="grid gap-16 lg:grid-cols-2">
           <div className="reveal">

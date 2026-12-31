@@ -3,24 +3,29 @@
  * Other locales must match this shape exactly (enforced with `satisfies Dictionary`).
  *
  * Conventions:
- * - `{ lead, accent, tail }` headlines: `accent` renders in gold foil as the emphasized phrase.
+ * - `{ lead, accent, tail }` headlines: `accent` renders in gold as the emphasized phrase.
  *   Any part may be an empty string. `lead` and `accent` are separated by a line break where noted.
  * - `{count}` is an interpolation placeholder and must be kept verbatim.
- * - Brand "DMG Marine", port/airport codes (MNL, HKG…), the BFAR license and Latin species names are never translated.
+ * - Brand "DM Golden", port/airport codes (MNL, HKG…), the BFAR license and Latin species names are never translated.
  */
 const en = {
   meta: {
-    title: "DMG Marine — Live Food Fish Exporter, Philippines",
+    title: "DM Golden — Live Food Fish Exporter, Philippines",
     description:
-      "DMG Marine Products Trading connects six wild Philippine fishing grounds with seafood companies in six Asian markets, shipping live to each client's specification.",
+      "DM Golden Marine Products Trading connects six wild Philippine fishing grounds with seafood companies in six Asian markets, shipping live to each client's specification.",
   },
   switcher: {
     label: "Language",
     current: "Current language",
   },
+  motion: {
+    pause: "Pause animation",
+    play: "Play animation",
+  },
   nav: {
+    menu: "Menu",
     brandTagline: "Marine Products Trading",
-    home: "DMG Marine home",
+    home: "DM Golden home",
     products: "Products",
     sourcing: "Sourcing",
     export: "Export",
@@ -30,10 +35,10 @@ const en = {
   },
   hero: {
     eyebrow: "Live Food Fish Exporter · Philippines",
-    /** Rendered as: lead + <foil>accent</foil> + tail */
+    /** Rendered as: lead + <gold>accent</gold> + tail */
     headline: { lead: "From Philippine waters to ", accent: "six Asian ports.", tail: " Alive." },
     intro:
-      "DMG Marine Products Trading connects six wild fishing grounds with seafood companies across East and Southeast Asia, shipping live to each client's exact specification.",
+      "DM Golden Marine Products Trading connects six wild fishing grounds with seafood companies across East and Southeast Asia, shipping live to each client's exact specification.",
     ctaRoutes: "See our routes",
     ctaProducts: "Products",
   },
@@ -91,11 +96,11 @@ const en = {
   sourcing: {
     imageAlt: "Live groupers in aerated holding tanks beside oxygen-packed shipping bags",
     photoEyebrow: "Hub · Manila",
-    /** Rendered as: lead <br> <foil>accent</foil> */
+    /** Rendered as: lead <br> <gold>accent</gold> */
     photoTitle: { lead: "Live holding", accent: "& packing", tail: "" },
     hubTag: "Hub",
     eyebrow: "Origin",
-    /** Rendered as: lead <br> <foil>accent</foil> */
+    /** Rendered as: lead <br> <gold>accent</gold> */
     headline: { lead: "Six grounds.", accent: "One hub.", tail: "" },
     body: "We source from numerous wild local fisheries across the Philippines, consolidating and conditioning live product before export.",
   },
@@ -117,7 +122,7 @@ const en = {
   },
   contact: {
     eyebrow: "Book a shipment",
-    /** Rendered as: lead <br> <foil>accent</foil> */
+    /** Rendered as: lead <br> <gold>accent</gold> */
     headline: { lead: "Where should", accent: "we ship next?", tail: "" },
     body: "Tell us the species, volume and destination port. We'll come back with availability and a quote.",
     name: "Name",
@@ -135,7 +140,7 @@ const en = {
     toastSuccess: "Quote request noted. We'll reply by email with availability.",
   },
   footer: {
-    copyright: "© 2026 DMG Marine Products Trading. All rights reserved.",
+    copyright: "© 2026 DM Golden Marine Products Trading. All rights reserved.",
     license: "BFAR LIC.",
   },
 };

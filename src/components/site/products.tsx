@@ -7,14 +7,14 @@ import { Card } from "@/components/ui/card";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { fmt } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
-import { CATEGORIES, PRODUCTS, pad2, type Product } from "@/lib/data";
+import { CATEGORIES, PRODUCTS, type Product } from "@/lib/data";
 import { Accent } from "./accent";
 import { Shaft } from "./ambient";
 
 type Filter = (typeof CATEGORIES)[number];
 type T = Pick<Dictionary, "products" | "species">;
 
-function ProductCard({ product, index, hidden, t }: { product: Product; index: number; hidden: boolean; t: T }) {
+function ProductCard({ product, hidden, t }: { product: Product; hidden: boolean; t: T }) {
   const name = t.species[product.id as keyof T["species"]];
   return (
     // display is toggled via style (not className) so the imperatively-added `.in` reveal class survives re-renders
@@ -36,30 +36,15 @@ function ProductCard({ product, index, hidden, t }: { product: Product; index: n
           >
             {t.products.categories[product.category]}
           </Badge>
-          <Badge
-            className="tag absolute top-4 right-4 h-auto text-[11px] rounded-full px-3 py-1 font-bold text-ink"
-            style={{ background: "linear-gradient(180deg,#FFE38A,#F2B705)" }}
-          >
-            {pad2(index + 1)}
-          </Badge>
         </div>
-        <div className="relative flex items-end justify-between gap-3 p-5">
-          <div>
-            <h3 className="display text-xl leading-tight font-black text-ivory">{name}</h3>
-            <p className="display mt-1 text-[15px] text-gold-200 italic">{product.latin}</p>
-          </div>
-          <span
-            aria-hidden="true"
-            className="arrow relative grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-full border border-gold-200/35 text-gold-200"
-          >
-            <span className="arrow-fill absolute inset-0 rounded-full" style={{ background: "linear-gradient(180deg,#FFE38A,#F2B705)" }} />
-            <span className="relative group-hover:text-ink">→</span>
-          </span>
+        <div className="p-5">
+          <h3 className="display text-xl leading-tight font-black text-ivory">{name}</h3>
+          <p className="display mt-1 text-[15px] text-gold-200 italic">{product.latin}</p>
         </div>
       </Card>
       <div
         className="glint pointer-events-none absolute inset-0 rounded-[22px]"
-        style={{ boxShadow: "inset 0 0 0 1px rgba(255,213,90,.6), 0 30px 60px -25px rgba(242,183,5,.4)" }}
+        style={{ boxShadow: "inset 0 0 0 1px rgba(255,213,90,.6)" }}
       />
     </a>
   );
@@ -89,7 +74,7 @@ export function Products({ t }: { t: T }) {
               <ToggleGroupItem
                 key={c}
                 value={c}
-                className="chip tag h-auto min-w-0 text-[11px] rounded-full px-4 py-2 font-normal"
+                className="chip tag h-11 min-w-0 text-[11px] rounded-full px-5 py-0 font-normal"
               >
                 {t.products.categories[c]}
               </ToggleGroupItem>
@@ -97,8 +82,8 @@ export function Products({ t }: { t: T }) {
           </ToggleGroup>
         </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {PRODUCTS.map((p, i) => (
-            <ProductCard key={p.id} product={p} index={i} t={t} hidden={filter !== "all" && p.category !== filter} />
+          {PRODUCTS.map((p) => (
+            <ProductCard key={p.id} product={p} t={t} hidden={filter !== "all" && p.category !== filter} />
           ))}
         </div>
       </div>

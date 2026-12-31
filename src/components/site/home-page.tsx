@@ -3,7 +3,6 @@ import { languageAlternates, localeHref, localeInfo, type Locale } from "@/i18n/
 import { getDictionary } from "@/i18n/get-dictionary";
 import { Contact } from "./contact";
 import { Credentials } from "./credentials";
-import { DepthGauge } from "./depth-gauge";
 import { ExportBoard } from "./export-board";
 import { Header } from "./header";
 import { Hero } from "./hero";
@@ -26,7 +25,6 @@ export async function HomePage({ locale }: { locale: Locale }) {
   const t = await getDictionary(locale);
   return (
     <>
-      <DepthGauge />
       <Header locale={locale} t={t} />
       <main>
         <Hero t={t} />

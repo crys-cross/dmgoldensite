@@ -46,7 +46,6 @@ export function RouteMap({ t, places }: Props) {
         backdropFilter: "blur(6px)",
       }}
     >
-      <div className="scales pointer-events-none absolute inset-0 opacity-40" />
       <div ref={scrollRef} className="relative overflow-x-auto md:overflow-visible">
         <svg
           ref={svgRef}
@@ -118,7 +117,7 @@ export function RouteMap({ t, places }: Props) {
                 <g key={m.code}>
                   <path d={d} className="route" fill="none" stroke="rgba(255,213,90,.18)" strokeWidth={8} strokeLinecap="round" style={delay} />
                   <path d={d} className="route" fill="none" stroke="url(#gold-line)" strokeWidth={2.2} strokeLinecap="round" style={delay} />
-                  <circle r={4} fill="#FFF3C9" style={{ filter: "drop-shadow(0 0 6px rgba(255,213,90,.95))" }}>
+                  <circle r={4} className="map-dot" fill="#FFF3C9" style={{ filter: "drop-shadow(0 0 6px rgba(255,213,90,.95))" }}>
                     <animateMotion dur={`${4 + i * 0.6}s`} repeatCount="indefinite" path={d} begin={`${i * 0.5}s`} />
                   </circle>
                 </g>

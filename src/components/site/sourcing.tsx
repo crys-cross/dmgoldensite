@@ -2,13 +2,11 @@ import Image from "next/image";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { SOURCES, pad2 } from "@/lib/data";
 import { Accent } from "./accent";
-import { Particles } from "./particles";
 
 export function Sourcing({ t }: { t: Pick<Dictionary, "sourcing" | "places"> }) {
   return (
     <section id="sourcing" className="zone-mid grain relative isolate overflow-hidden py-[112px]">
       <div className="foil-rule absolute inset-x-0 top-0 h-px opacity-40" />
-      <Particles sparse />
       <div className="relative z-[1] mx-auto grid max-w-7xl items-center gap-16 px-5 md:px-10 lg:grid-cols-12">
         <div className="reveal relative lg:col-span-5">
           <div className="surface-float relative aspect-[4/5] overflow-hidden rounded-[28px]">
@@ -30,7 +28,7 @@ export function Sourcing({ t }: { t: Pick<Dictionary, "sourcing" | "places"> }) 
           </div>
           <div className="surface-elev absolute -top-6 -right-3 rounded-2xl px-6 py-5 md:-right-10">
             <p className="tag text-lagoon-100/70">{t.sourcing.hubTag}</p>
-            <p className="display foil text-2xl font-black">MNL</p>
+            <p className="display text-gold-300 text-2xl font-black">MNL</p>
           </div>
         </div>
         <div className="lg:col-span-7">

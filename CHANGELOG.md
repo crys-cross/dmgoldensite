@@ -1,4 +1,12 @@
 # Changelog
+## [v0.1.0] - 2026/12/31
+
+- New logo, a realistic eel with four shells, in the header, browser tab and phone home screen icon. It now shows in full color in the hero on every screen size. The site now says "DM Golden" instead of "DMG Marine" in every language.
+- Fixed the header running off the screen on tablets. Phones and tablets now have a menu, and header buttons and product filters are easier to tap.
+- Hero text is easier to read, with deeper water behind it.
+- Calmer look: removed the gold specks, scale texture, depth gauge, blinking dots, card numbers and card arrows. Flatter buttons, softer shadows, and gold foil only in the hero headline.
+- Added a switch to pause animation. The choice is remembered. Animation now starts on even if the device asks for reduced motion.
+
 ## [v0.0.2] - 2026/11/7
 
 - Added a language switcher (header) and translations: Simplified Chinese / Putonghua (`/zh-CN`), Traditional Chinese / Taiwan Guoyu (`/zh-TW`) and Vietnamese (`/vi`). English stays at `/`.

@@ -2,17 +2,22 @@ import type { Dictionary } from "./en";
 
 const dict = {
   meta: {
-    title: "DMG Marine — Nhà xuất khẩu cá sống tại Philippines",
+    title: "DM Golden — Nhà xuất khẩu cá sống tại Philippines",
     description:
-      "DMG Marine Products Trading kết nối sáu ngư trường khai thác tự nhiên tại Philippines với các doanh nghiệp thủy sản ở sáu thị trường châu Á, giao hàng sống theo quy cách của từng khách hàng.",
+      "DM Golden Marine Products Trading kết nối sáu ngư trường khai thác tự nhiên tại Philippines với các doanh nghiệp thủy sản ở sáu thị trường châu Á, giao hàng sống theo quy cách của từng khách hàng.",
   },
   switcher: {
     label: "Ngôn ngữ",
     current: "Ngôn ngữ hiện tại",
   },
+  motion: {
+    pause: "Tạm dừng chuyển động",
+    play: "Bật chuyển động",
+  },
   nav: {
+    menu: "Menu",
     brandTagline: "Kinh doanh thủy sản",
-    home: "Trang chủ DMG Marine",
+    home: "Trang chủ DM Golden",
     products: "Sản phẩm",
     sourcing: "Nguồn hàng",
     export: "Xuất khẩu",
@@ -24,7 +29,7 @@ const dict = {
     eyebrow: "Xuất khẩu cá sống · Philippines",
     headline: { lead: "Từ biển Philippines, ", accent: "giao sống đến sáu cảng châu Á.", tail: "" },
     intro:
-      "DMG Marine Products Trading kết nối sáu ngư trường khai thác tự nhiên với các doanh nghiệp thủy sản khắp Đông Á và Đông Nam Á, giao hàng sống theo đúng quy cách từng khách hàng yêu cầu.",
+      "DM Golden Marine Products Trading kết nối sáu ngư trường khai thác tự nhiên với các doanh nghiệp thủy sản khắp Đông Á và Đông Nam Á, giao hàng sống theo đúng quy cách từng khách hàng yêu cầu.",
     ctaRoutes: "Xem tuyến vận chuyển",
     ctaProducts: "Sản phẩm",
   },
@@ -120,7 +125,7 @@ const dict = {
     toastSuccess: "Đã ghi nhận yêu cầu báo giá. Chúng tôi sẽ phản hồi qua email về nguồn hàng sẵn có.",
   },
   footer: {
-    copyright: "© 2026 DMG Marine Products Trading. Mọi quyền được bảo lưu.",
+    copyright: "© 2026 DM Golden Marine Products Trading. Mọi quyền được bảo lưu.",
     license: "GP BFAR",
   },
 } satisfies Dictionary;

@@ -2,17 +2,22 @@ import type { Dictionary } from "./en";
 
 const dict = {
   meta: {
-    title: "DMG Marine — 菲律賓食用活魚出口商",
+    title: "DM Golden — 菲律賓食用活魚出口商",
     description:
-      "DMG Marine Products Trading 串聯菲律賓六處天然漁場與亞洲六個市場的水產業者，依客戶指定規格供應活鮮。",
+      "DM Golden Marine Products Trading 串聯菲律賓六處天然漁場與亞洲六個市場的水產業者，依客戶指定規格供應活鮮。",
   },
   switcher: {
     label: "語言",
     current: "目前語言",
   },
+  motion: {
+    pause: "暫停動畫",
+    play: "播放動畫",
+  },
   nav: {
+    menu: "選單",
     brandTagline: "水產品貿易",
-    home: "DMG Marine 首頁",
+    home: "DM Golden 首頁",
     products: "產品",
     sourcing: "產地",
     export: "出口",
@@ -24,7 +29,7 @@ const dict = {
     eyebrow: "食用活魚出口商·菲律賓",
     headline: { lead: "從菲律賓海域，", accent: "活鮮送抵亞洲六港。", tail: "" },
     intro:
-      "DMG Marine Products Trading 串聯六處天然漁場與東亞、東南亞的水產業者，依各客戶指定規格安排活體出貨。",
+      "DM Golden Marine Products Trading 串聯六處天然漁場與東亞、東南亞的水產業者，依各客戶指定規格安排活體出貨。",
     ctaRoutes: "查看航線",
     ctaProducts: "產品",
   },
@@ -120,7 +125,7 @@ const dict = {
     toastSuccess: "已收到您的詢價需求，我們將以電子郵件回覆供貨狀況。",
   },
   footer: {
-    copyright: "© 2026 DMG Marine Products Trading。版權所有。",
+    copyright: "© 2026 DM Golden Marine Products Trading。版權所有。",
     license: "BFAR執照",
   },
 } satisfies Dictionary;
